@@ -1,9 +1,0 @@
-{
-  "name": "kelvin-md-bot",
-  "version": "4.0.0",
-  "description": "Kelvin MD WhatsApp bot: Baileys gateway + Python command core",
-  "main": "gateway/index.js",
-  "scripts": { "start": "node gateway/index.js" },
-  "engines": { "node": ">=20" },
-  "dependencies": { "@itsliaaa/baileys": "latest" }
-}
